@@ -1,0 +1,1 @@
+# A-Study-on-Multi-objective-Crop-Planting-Planning-for-a-Rural-Village
